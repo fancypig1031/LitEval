@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.env
+*.sqlite*
+*.log
+*.jsonl
+.format/
+format.tgz
+liteval-*-research.json
+LitEval-source.zip

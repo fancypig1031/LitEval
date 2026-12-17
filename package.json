@@ -1,0 +1,1 @@
+{"name":"liteval-workspace","private":true,"scripts":{"setup":"npm --prefix app ci","start":"npm --prefix app start","build":"npm --prefix app run build","test":"npm --prefix app test"}}
